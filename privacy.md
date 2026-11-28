@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: October 31, 2026**
+**Last updated: November 28, 2026**
 
 This Privacy Policy explains how **Football Cognitive Trainer** ("the App", "we", "us") collects, uses, shares, and protects information when you use our mobile application.
 
@@ -22,7 +22,7 @@ When you register, we collect:
 - A flag indicating whether the account belongs to a person under 18 ("minor flag"), which you or your academy provide at registration
 
 ### 2.2 Profile Information
-- Optional profile picture (avatar) that you upload. Accounts identified as belonging to users under 18 cannot upload their own photo
+- An avatar. You can choose a ready-made avatar (a simple emoji on a coloured background, stored only as a short text identifier). Adult users (18+) may instead upload their own photo. Accounts identified as belonging to users under 18 can only use ready-made avatars and cannot upload a photo; this is enforced on our servers as well as in the App
 - Likes you receive from teammates
 
 ### 2.3 Training and Performance Data
@@ -93,7 +93,6 @@ These providers may process data on servers outside Armenia, including in the Eu
 - **Teammates in your organization** can see your nickname, avatar, scores, and ranking on leaderboards, and can give you likes.
 - The App contains no public chat or free-text messaging between users.
 - Information is not shown to users outside your organization, except as described in Section 4.
-- If you leave a team (or your coach disbands it), your past results are detached from that team and are no longer visible to its coach.
 
 ## 8. Your Rights
 
